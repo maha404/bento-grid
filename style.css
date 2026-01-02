@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.bento-grid {
+  display: grid;
+  grid-auto-columns: 200px;
+  grid-auto-rows: 200px;
+  grid-template-areas: 
+    "box-1 box-1 box-2 box-2"
+    "box-1 box-1 box-3 box-4"
+    "box-5 box-5 box-5 box-6";
+  gap: 2rem;
+}
+
+.box1 {
+  padding: 1rem;
+  background-color: coral;
+  grid-area: box-1;
+}
+
+.box2 {
+  padding: 1rem;
+  background-color: lightblue;
+  grid-area: box-2;
+}
+
+.box3 {
+  padding: 1rem;
+  background-color: lightgreen;
+  grid-area: box-3;
+}
+
+.box4 {
+  padding: 1rem;
+  background-color: lightpink;
+  grid-area: box-4;
+}
+
+.box5 {
+  padding: 1rem;
+  background-color: lightgray;
+  grid-area: box-5;
+}
+
+.box6 {
+  padding: 1rem;
+  background-color: lightyellow;
+  grid-area: box-6;
+}
